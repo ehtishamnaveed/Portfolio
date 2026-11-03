@@ -1,0 +1,116 @@
+---
+// Hero.astro - Flagship Light Hero Section with Interactive Kinetic Canvas
+import InteractiveHeroCanvas from './InteractiveHeroCanvas.astro';
+---
+
+<section class="relative min-h-[92vh] pt-32 pb-20 flex flex-col justify-center items-center overflow-hidden bg-white">
+  <!-- Interactive Kinetic Canvas Layer -->
+  <InteractiveHeroCanvas />
+
+  <!-- Subtle Ambient Glows -->
+  <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-gradient-to-tr from-blue-100/40 to-indigo-100/30 rounded-full blur-3xl pointer-events-none -z-1"></div>
+
+  <div class="relative z-10 max-w-5xl mx-auto px-6 text-center flex flex-col items-center">
+    <!-- Status Badge -->
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200/90 text-slate-700 text-xs font-semibold shadow-xs mb-8 hover:border-blue-300 transition-colors">
+      <span class="flex h-2 w-2 relative">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+      </span>
+      <span>Islamabad, Pakistan & Remote Worldwide</span>
+      <span class="text-slate-300">|</span>
+      <span class="text-blue-600 font-bold">Dynamic Leo (Jan 2025 – Present)</span>
+    </div>
+
+    <!-- Main Title -->
+    <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-slate-950 tracking-tight leading-[1.1] mb-6 max-w-4xl">
+      Muhammad Ehtisham
+      <span class="block text-2xl sm:text-4xl md:text-5xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-slate-800 mt-2">
+        Programmer at Heart. Architect by Craft.
+      </span>
+    </h1>
+
+    <!-- Subtitle / Bio Teaser -->
+    <p class="text-lg sm:text-xl text-slate-600 max-w-2xl font-normal leading-relaxed mb-10">
+      "Technical Roots, Creative Wings." Building resilient, high-speed digital architectures — from headless WooCommerce and custom Elementor engines to modern Astro platforms and AI algorithms.
+    </p>
+
+    <!-- Call to Actions -->
+    <div class="flex flex-wrap items-center justify-center gap-4 mb-16">
+      <a 
+        href="#featured" 
+        class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700 transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5"
+      >
+        <span>Explore Featured Projects</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="7" x2="17" y2="17"></line>
+          <polyline points="17 7 17 17 7 17"></polyline>
+        </svg>
+      </a>
+
+      <a 
+        href="#archive" 
+        class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-800 font-semibold text-sm border border-slate-200/90 hover:border-slate-300 hover:bg-slate-50 transition-all shadow-sm hover:-translate-y-0.5"
+      >
+        <span>View 30+ Client Works</span>
+        <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold">Live</span>
+      </a>
+
+      <a 
+        href="https://github.com/ehtishamnaveed" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-slate-100 text-slate-700 hover:text-slate-900 font-medium text-sm hover:bg-slate-200/80 transition-all"
+        title="GitHub Profile"
+      >
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+        </svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+
+    <!-- Live Performance Metrics Bento Row -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-4xl text-left">
+      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
+        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
+          <span>30</span><span class="text-blue-600">+</span>
+        </div>
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
+          Client Deployments
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1">UAE, UK, US & Pakistan</p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
+        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
+          <span>100</span><span class="text-emerald-500">%</span>
+        </div>
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
+          Client Satisfaction
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1">Engineered to perfection</p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
+        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
+          <span>&lt;0.5</span><span class="text-indigo-600">s</span>
+        </div>
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
+          Avg First Paint
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1">Optimal Core Web Vitals</p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
+        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
+          <span>Full</span><span class="text-blue-600">Stack</span>
+        </div>
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
+          Architecture
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1">WordPress, Node, Astro</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,34 @@
+---
+// Footer.astro - Minimalist light footer
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="py-12 bg-white border-t border-slate-200/80">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-slate-500">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-xs">
+        ME
+      </div>
+      <div>
+        <p class="font-bold text-slate-800 text-xs">Muhammad Ehtisham Naveed</p>
+        <p class="text-[11px] text-slate-400">Islamabad, Pakistan</p>
+      </div>
+    </div>
+
+    <div class="text-xs text-center text-slate-400">
+      © {currentYear} Muhammad Ehtisham. All rights reserved. Built with Astro & Tailwind CSS.
+    </div>
+
+    <div>
+      <a 
+        href="#" 
+        class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+      >
+        <span>Back to top</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>

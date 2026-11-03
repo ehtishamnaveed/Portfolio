@@ -1,0 +1,129 @@
+---
+// About.astro - Technical Narrative & Engineering Bento
+---
+
+<section id="about" class="py-24 bg-slate-50/70 border-y border-slate-200/80 relative">
+  <div class="max-w-6xl mx-auto px-6">
+    <!-- Section Heading -->
+    <div class="flex flex-col items-center text-center mb-16">
+      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3">
+        About Me
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+        Technical Roots, Creative Wings
+      </h2>
+      <p class="text-base sm:text-lg text-slate-600 max-w-2xl mt-3">
+        Bridging the gap between pixel-perfect aesthetics and robust, scalable backend architecture.
+      </p>
+    </div>
+
+    <!-- Bento Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+      <!-- Main Story Card (8 Cols) -->
+      <div class="md:col-span-8 p-8 sm:p-10 rounded-3xl bg-white border border-slate-200/90 shadow-soft flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 font-bold text-lg">
+              ME
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-900">Muhammad Ehtisham</h3>
+              <p class="text-sm text-slate-500 font-medium">Software Engineer • Dynamic Leo (Islamabad)</p>
+            </div>
+          </div>
+
+          <p class="text-slate-600 leading-relaxed text-base sm:text-lg mb-4">
+            Hi, I’m <strong>Muhammad Ehtisham</strong> — a WordPress Architect and Backend Developer with a deep specialization in building clean, responsive, and well-structured frontend systems. My expertise extends from headless WooCommerce configurations and custom ACF architectures to high-performance static rendering engines like Astro.
+          </p>
+
+          <p class="text-slate-600 leading-relaxed text-base sm:text-lg mb-6">
+            Beyond the CMS ecosystem, I have an engineering foundation in backend development, having contributed to high-throughput RESTful APIs, microservices, and server-side logic with Node.js and Express. At <strong>Dynamic Leo in Islamabad (Jan 2025 – Present)</strong>, I lead frontend and CMS architecture, delivering robust commercial software for international clients across the UAE, UK, and North America.
+          </p>
+        </div>
+
+        <div class="pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-6">
+            <div>
+              <div class="text-xs text-slate-400 uppercase font-semibold">Location</div>
+              <div class="text-sm font-bold text-slate-800">Islamabad, PK</div>
+            </div>
+            <div>
+              <div class="text-xs text-slate-400 uppercase font-semibold">Current Role</div>
+              <div class="text-sm font-bold text-slate-800">Web Architect @ Dynamic Leo</div>
+            </div>
+            <div>
+              <div class="text-xs text-slate-400 uppercase font-semibold">Availability</div>
+              <div class="text-sm font-bold text-emerald-600">Open for Select Contracts</div>
+            </div>
+          </div>
+
+          <a 
+            href="#contact" 
+            class="text-sm font-bold text-blue-600 hover:text-blue-700 flex items-center gap-1 group"
+          >
+            <span>Let's collaborate</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Principles Card (4 Cols) -->
+      <div class="md:col-span-4 p-8 rounded-3xl bg-white border border-slate-200/90 shadow-soft flex flex-col justify-between">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>
+            Core Engineering Tenets
+          </h3>
+
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                ✓
+              </div>
+              <div>
+                <strong class="text-sm text-slate-900 block font-semibold">Zero Bloat Mentality</strong>
+                <p class="text-xs text-slate-500 leading-normal">Clean code over bloated plugins. Every line written has purpose and measurable utility.</p>
+              </div>
+            </li>
+
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                ✓
+              </div>
+              <div>
+                <strong class="text-sm text-slate-900 block font-semibold">Sub-Second Performance</strong>
+                <p class="text-xs text-slate-500 leading-normal">Optimized assets, native caching, edge delivery, and 95+ Core Web Vitals.</p>
+              </div>
+            </li>
+
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                ✓
+              </div>
+              <div>
+                <strong class="text-sm text-slate-900 block font-semibold">Fluid Responsive UX</strong>
+                <p class="text-xs text-slate-500 leading-normal">Seamless cross-device experiences with GSAP, Lenis, and Tailwind styling.</p>
+              </div>
+            </li>
+
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                ✓
+              </div>
+              <div>
+                <strong class="text-sm text-slate-900 block font-semibold">Decoupled Flexibility</strong>
+                <p class="text-xs text-slate-500 leading-normal">Headless CMS, REST/GraphQL APIs, and Astro static/hybrid generation.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-slate-100 bg-slate-50 -mx-8 -mb-8 p-6 rounded-b-3xl">
+          <div class="text-xs text-slate-500 italic">
+            "When I'm away from the screen, I enjoy digital art, architectural study, and creative experimentation."
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

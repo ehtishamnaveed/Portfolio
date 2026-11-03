@@ -1,0 +1,104 @@
+---
+// Contact.astro - High-Signal Direct Contact Card
+---
+
+<section id="contact" class="py-24 bg-slate-50/70 border-t border-slate-200/80 relative">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="p-8 sm:p-14 rounded-3xl bg-white border border-slate-200/90 shadow-soft text-center relative overflow-hidden">
+      <!-- Decorative ambient corner gradient -->
+      <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-100/50 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-indigo-100/50 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-bold uppercase tracking-wider mb-4">
+          Initiate Contact
+        </div>
+
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+          Want to work together?
+        </h2>
+
+        <p class="text-slate-600 text-base sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
+          I’m currently available for high-impact web engineering contracts, headless WooCommerce architectures, and performance optimization projects.
+        </p>
+
+        <!-- Direct Email Interaction Pill -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
+          <a 
+            href="mailto:pakimtehan@gmail.com" 
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-blue-600 text-white font-bold text-sm hover:bg-blue-700 transition-all shadow-md hover:shadow-lg"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+            <span>pakimtehan@gmail.com</span>
+          </a>
+
+          <button 
+            id="copy-email-btn"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-slate-100 text-slate-700 font-semibold text-sm hover:bg-slate-200/80 hover:text-slate-900 transition-all border border-slate-200"
+            title="Copy email to clipboard"
+          >
+            <svg id="copy-icon" class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" stroke-width="2"></rect>
+              <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke-width="2"></path>
+            </svg>
+            <span id="copy-text">Copy Email</span>
+          </button>
+        </div>
+
+        <!-- Social Proof Links -->
+        <div class="flex flex-wrap items-center justify-center gap-6 pt-8 border-t border-slate-100 text-sm font-semibold text-slate-600">
+          <a 
+            href="https://www.linkedin.com/in/ehtishamnaveed/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="hover:text-blue-600 transition-colors flex items-center gap-1.5"
+          >
+            <span>LinkedIn</span>
+            <span class="text-xs text-slate-400">↗</span>
+          </a>
+          <span class="text-slate-200">•</span>
+          <a 
+            href="https://github.com/ehtishamnaveed" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="hover:text-blue-600 transition-colors flex items-center gap-1.5"
+          >
+            <span>GitHub</span>
+            <span class="text-xs text-slate-400">↗</span>
+          </a>
+          <span class="text-slate-200">•</span>
+          <a 
+            href="https://armultibiz.pages.dev" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="hover:text-blue-600 transition-colors flex items-center gap-1.5"
+          >
+            <span>A & R MultiBiz</span>
+            <span class="text-xs text-slate-400">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const copyBtn = document.getElementById('copy-email-btn');
+  const copyText = document.getElementById('copy-text');
+
+  if (copyBtn && copyText) {
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('pakimtehan@gmail.com');
+        copyText.textContent = 'Copied to Clipboard! ✓';
+        setTimeout(() => {
+          copyText.textContent = 'Copy Email';
+        }, 2500);
+      } catch (err) {
+        copyText.textContent = 'pakimtehan@gmail.com';
+      }
+    });
+  }
+</script>

@@ -1,0 +1,129 @@
+---
+// Navbar.astro - Floating Porcelain Glass Navigation
+---
+
+<header class="fixed top-5 left-0 right-0 z-50 flex justify-center px-4 transition-all duration-300 pointer-events-none" id="site-header">
+  <nav class="pointer-events-auto flex items-center justify-between gap-4 md:gap-8 px-5 py-3 rounded-full bg-white/95 backdrop-blur-2xl shadow-float border border-slate-200/95 max-w-5xl w-full">
+    <!-- Brand / Name -->
+    <a href="#" class="flex items-center gap-3 group text-slate-900 transition-colors">
+      <div class="w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-sm shadow-sm group-hover:scale-105 transition-transform">
+        ME
+      </div>
+      <div class="flex flex-col">
+        <span class="font-bold text-sm tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors">
+          Muhammad Ehtisham
+        </span>
+        <span class="text-[10px] text-emerald-600 flex items-center gap-1 font-medium -mt-0.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+          Available for Hire
+        </span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation Links -->
+    <ul class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600">
+      <li>
+        <a href="#about" class="px-3 py-1.5 rounded-full hover:text-blue-600 hover:bg-slate-100/70 transition-all">
+          About
+        </a>
+      </li>
+      <li>
+        <a href="#featured" class="px-3 py-1.5 rounded-full hover:text-blue-600 hover:bg-slate-100/70 transition-all">
+          Featured Work
+        </a>
+      </li>
+      <li>
+        <a href="#archive" class="px-3 py-1.5 rounded-full hover:text-blue-600 hover:bg-slate-100/70 transition-all">
+          Client Archive
+        </a>
+      </li>
+      <li>
+        <a href="#skills" class="px-3 py-1.5 rounded-full hover:text-blue-600 hover:bg-slate-100/70 transition-all">
+          Stack & Skills
+        </a>
+      </li>
+      <li>
+        <a href="#contact" class="px-3 py-1.5 rounded-full hover:text-blue-600 hover:bg-slate-100/70 transition-all">
+          Contact
+        </a>
+      </li>
+    </ul>
+
+    <!-- Right Side CTA & Mobile Toggle -->
+    <div class="flex items-center gap-2">
+      <a 
+        href="#contact" 
+        class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-900 text-white text-xs font-semibold hover:bg-blue-600 transition-all shadow-sm hover:shadow"
+      >
+        <span>Get in Touch</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button 
+        id="mobile-menu-btn" 
+        aria-label="Toggle Menu"
+        class="md:hidden p-2 rounded-full text-slate-700 hover:bg-slate-100 focus:outline-none transition-colors"
+      >
+        <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+        <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Dropdown Menu -->
+  <div 
+    id="mobile-dropdown" 
+    class="pointer-events-auto hidden fixed top-20 left-4 right-4 bg-white/95 backdrop-blur-xl border border-slate-200/90 rounded-2xl p-5 shadow-float flex-col gap-3 md:hidden z-50 transition-all duration-300"
+  >
+    <a href="#about" class="mobile-nav-link text-slate-700 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-slate-50">About</a>
+    <a href="#featured" class="mobile-nav-link text-slate-700 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-slate-50">Featured Work</a>
+    <a href="#archive" class="mobile-nav-link text-slate-700 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-slate-50">Client Archive</a>
+    <a href="#skills" class="mobile-nav-link text-slate-700 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-slate-50">Stack & Skills</a>
+    <a href="#contact" class="mobile-nav-link text-slate-700 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-slate-50">Contact</a>
+    <hr class="border-slate-100 my-1" />
+    <a href="#contact" class="mobile-nav-link text-center py-2.5 rounded-xl bg-blue-600 text-white font-semibold text-sm shadow">
+      Get in Touch
+    </a>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const dropdown = document.getElementById('mobile-dropdown');
+  const openIcon = document.getElementById('menu-icon-open');
+  const closeIcon = document.getElementById('menu-icon-close');
+
+  if (btn && dropdown && openIcon && closeIcon) {
+    btn.addEventListener('click', () => {
+      const isHidden = dropdown.classList.contains('hidden');
+      if (isHidden) {
+        dropdown.classList.remove('hidden');
+        dropdown.classList.add('flex');
+        openIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      } else {
+        dropdown.classList.add('hidden');
+        dropdown.classList.remove('flex');
+        openIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        dropdown.classList.add('hidden');
+        dropdown.classList.remove('flex');
+        openIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      });
+    });
+  }
+</script>

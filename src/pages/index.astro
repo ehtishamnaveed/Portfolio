@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import FeaturedProjects from '../components/FeaturedProjects.astro';
+import ProjectArchive from '../components/ProjectArchive.astro';
+import SkillsMatrix from '../components/SkillsMatrix.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Muhammad Ehtisham — Programmer at Heart. Architect by Craft."
+  description="Portfolio of Muhammad Ehtisham Naveed: Full-Stack Engineer, WordPress Architect, and Creative Technologist. Specializing in high-performance web systems and headless architectures."
+>
+  <Navbar />
+  <main>
+    <Hero />
+    <About />
+    <FeaturedProjects />
+    <ProjectArchive />
+    <SkillsMatrix />
+    <Contact />
+  </main>
+  <Footer />
+</Layout>
