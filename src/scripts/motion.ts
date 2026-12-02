@@ -88,6 +88,9 @@ mm.add('(prefers-reduced-motion: no-preference)', () => {
   mm.add('(max-width: 767px)', () => {
     gsap.utils.toArray<HTMLElement>('.slide').forEach((sl) => {
       gsap.from(sl, { y: 40, autoAlpha: 0, duration: 1, ease, scrollTrigger: { trigger: sl, start: 'top 88%', once: true } });
+      // Same details as desktop: the screenshot settles in and the copy rises line by line.
+      gsap.from(sl.querySelector('.slide-img'), { scale: 1.06, xPercent: 8, duration: 1.2, ease, scrollTrigger: { trigger: sl, start: 'top 88%', once: true } });
+      gsap.from(sl.querySelector('.slide-copy')!.children, { y: 30, autoAlpha: 0, duration: 0.8, stagger: 0.08, ease, scrollTrigger: { trigger: sl, start: 'top 85%', once: true } });
     });
   });
 
