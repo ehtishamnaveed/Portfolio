@@ -1,38 +1,29 @@
-<!-- Full-bleed media card inside a warm frame; oversized statement anchored bottom-left. -->
-<section id="top" class="hero relative h-[100dvh] overflow-hidden bg-[#F4F1EA] p-3 text-white sm:p-4">
-  <div class="relative h-full w-full overflow-hidden rounded-[28px] bg-[#0B1D26]">
-    <div class="hero-media absolute inset-0" aria-hidden="true">
-      <video class="hero-video h-full w-full object-cover" autoplay muted loop playsinline preload="auto" poster="/assets/hero-playful.webp">
-        <source src="/assets/hero-playful.mp4" type="video/mp4" />
-      </video>
-    </div>
-    <div class="absolute inset-0 bg-gradient-to-t from-[#0B1D26]/90 via-[#0B1D26]/35 to-[#0B1D26]/10" aria-hidden="true"></div>
+<!-- Full-viewport background video; small statement anchored bottom-left. -->
+<section id="top" class="hero relative h-[100dvh] overflow-hidden bg-[#0B1D26] text-white">
+  <div class="hero-media absolute inset-0" aria-hidden="true">
+    <video class="hero-video h-full w-full object-cover" autoplay muted loop playsinline preload="auto" poster="/assets/hero-infographic-poster.webp">
+      <source src="/assets/hero-infographic.mp4" type="video/mp4" />
+    </video>
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-t from-[#0B1D26]/85 via-[#0B1D26]/25 to-transparent" aria-hidden="true"></div>
 
-    <div class="absolute left-6 top-6 flex items-center gap-3 sm:left-10 sm:top-8">
-      <span class="grid h-9 w-9 place-items-center rounded-full bg-white text-[13px] font-bold text-[#0B1D26]" aria-hidden="true">EN</span>
-      <span class="text-[15px] font-semibold tracking-[-0.01em]">Ehtisham Naveed</span>
-    </div>
+  <div class="absolute bottom-0 left-0 w-full max-w-[460px] px-6 pb-8 sm:px-10 sm:pb-10">
+    <p class="hero-fade inline-flex items-center gap-2 text-[13px] font-medium text-white/85">
+      <span class="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>Available for freelance work
+    </p>
 
-    <div class="absolute inset-x-0 bottom-0 px-6 pb-10 sm:px-10 sm:pb-12 lg:px-16 lg:pb-14">
-      <p class="hero-fade inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[14px] font-medium backdrop-blur">
-        <span class="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true"></span>Available for freelance work
-      </p>
+    <h1 class="mt-4 text-[clamp(1.5rem,2.4vw,2.1rem)] font-semibold leading-[1.1] tracking-[-0.025em]">
+      <span class="block overflow-hidden pb-1"><span class="hero-line inline-block">Programmer at heart,</span></span>
+      <span class="block overflow-hidden pb-1"><span class="hero-line inline-block text-[#BFD9E8]">web &amp; AI builder by craft.</span></span>
+    </h1>
 
-      <h1 class="mt-6 text-[clamp(2.6rem,min(7vw,13vh),6.5rem)] font-bold leading-[0.98] tracking-[-0.045em]">
-        <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">Programmer at heart,</span></span>
-        <span class="block overflow-hidden pb-2"><span class="hero-line inline-block text-[#BFD9E8]">web &amp; AI builder</span></span>
-        <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">by craft.</span></span>
-      </h1>
+    <p class="hero-fade mt-3 max-w-[40ch] text-[14px] leading-[1.6] text-white/75">
+      I'm Muhammad Ehtisham Naveed. I build WooCommerce sites, run SEO and create AI automation for businesses in the UK, UAE and Pakistan.
+    </p>
 
-      <div class="mt-6 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-        <p class="hero-fade max-w-[46ch] text-[17px] leading-[1.7] text-white/80">
-          I'm Muhammad Ehtisham Naveed. I build WooCommerce sites, run SEO and create AI automation for businesses in the UK, UAE and Pakistan.
-        </p>
-        <div class="hero-fade flex flex-wrap gap-3">
-          <a href="#work" class="btn-primary group bg-white text-[#0B1D26] hover:bg-[#EAF1F6]">See my work <span aria-hidden="true" class="ml-2 inline-block transition-transform duration-200 group-hover:translate-x-1">→</span></a>
-          <a href="#contact" class="btn-ghost text-white ring-white/40 hover:bg-white/10">Get in touch</a>
-        </div>
-      </div>
+    <div class="hero-fade mt-5 flex flex-wrap gap-2.5">
+      <a href="#work" class="btn-primary group bg-white px-5 py-2.5 text-[14px] text-[#0B1D26] hover:bg-[#EAF1F6]">See my work <span aria-hidden="true" class="ml-1.5 inline-block transition-transform duration-200 group-hover:translate-x-1">→</span></a>
+      <a href="#contact" class="btn-ghost px-5 py-2.5 text-[14px] text-white ring-white/40 hover:bg-white/10">Get in touch</a>
     </div>
   </div>
 </section>

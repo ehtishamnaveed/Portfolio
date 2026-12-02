@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.astro": {
-    "mtime": 1796222876.7748091,
-    "seen": 1796222887.7444537,
-    "ast_hash": "ea07acb78e92e2a3bdc7a08cc1d01b74",
+    "mtime": 1796222972.3192894,
+    "seen": 1796222983.2835658,
+    "ast_hash": "fe19457ccf0d74fdb5dacf0ce7319197",
     "semantic_hash": ""
   },
   "src/components/Logos.astro": {
