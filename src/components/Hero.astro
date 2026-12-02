@@ -1,27 +1,39 @@
 ---
-// Hero: clean 50/50 layout. LEFT = info (name, profession, intro, CTA).
-// RIGHT = vibrant web-based infographic/animation video, NO overlay/tint.
-// Motion is a simple fade-in for the left column; motion.ts handles it.
-// NOTE: hero-9.mp4 is the pre-existing asset in the repo. A licensed
-// web-based infographic/animation video has not been downloaded or
-// license-verified in this session, so the current asset is kept with the
-// overlay removed. License: unverified — replace with a verified free-for-
-// commercial-use infographic/animation video before launch if required.
+// Editorial hero: oversized serif statement on warm paper grain, with project thumbnails
+// scattered around it. Adapted for a developer portfolio (no brand logo, real project shots).
+const tiles = [
+  { src: '/assets/projects/spc.webp', alt: 'Smart Property Checks', cls: 'left-[4%] top-[16%] w-[13vw] max-w-[190px] -rotate-3' },
+  { src: '/assets/projects/luminor.webp', alt: 'Luminor Case', cls: 'right-[5%] top-[12%] w-[12vw] max-w-[180px] rotate-2' },
+  { src: '/assets/projects/gemini-live.webp', alt: 'Gemini Live', cls: 'left-[10%] bottom-[12%] w-[11vw] max-w-[160px] rotate-2' },
+  { src: '/assets/projects/tpf-studio.webp', alt: 'TPF Studio', cls: 'right-[9%] bottom-[16%] w-[15vw] max-w-[230px] -rotate-2' },
+  { src: '/assets/projects/pakimtehan-ai-posters.webp', alt: 'Pakimtehan AI posters', cls: 'left-[27%] top-[7%] w-[8vw] max-w-[120px] rotate-3' },
+];
 ---
-<section id="top" class="hero relative min-h-[700px] h-[100dvh] bg-[#F5F5F3] text-[#0B1D26] overflow-hidden">
-  <div class="mx-auto max-w-[1300px] w-full px-5 sm:px-8 lg:px-12 h-full">
-    <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center h-full">
-      <div class="hero-info self-center lg:col-span-1">
-        <h1 class="hero-name text-[clamp(2.4rem,4.2vw,4.8rem)] font-bold leading-[1.04] tracking-[-0.035em] text-[#0B1D26] mb-4">Muhammad Ehtisham Naveed</h1>
-        <p class="hero-prof text-[clamp(1.15rem,1.7vw,1.4rem)] font-semibold leading-snug text-[#1F3E51] mb-6">Web Developer and AI Automation Engineer</p>
-        <p class="hero-intro max-w-[50ch] text-[17px] leading-relaxed text-[#374151] mb-8">I build WordPress and WooCommerce websites that bring in customers, run technical SEO, and create AI automation that takes repetitive work off a team.</p>
-        <a href="#work" class="btn-primary">See my work ↗</a>
-      </div>
-      <div class="hero-video-wrap relative rounded-[28px] overflow-hidden border border-slate-200 shadow-lg lg:col-span-1 aspect-[16/9]">
-        <video class="hero-video w-full h-full object-cover" autoplay muted loop playsinline preload="auto" poster="/assets/hero-poster.webp">
-          <source src="/assets/hero-9.mp4" type="video/mp4" />
-        </video>
-      </div>
+<section id="top" class="hero hero-grain relative flex min-h-[100dvh] items-center overflow-hidden bg-[#F4F1EA] text-[#0B1D26]">
+  {tiles.map((t) => (
+    <img src={t.src} alt={t.alt} loading="eager" decoding="async" class={`hero-tile absolute hidden rounded-[14px] object-cover shadow-[0_18px_40px_-18px_rgba(11,29,38,0.45)] md:block ${t.cls}`} />
+  ))}
+
+  <div class="relative mx-auto flex w-full max-w-[1280px] flex-col items-center px-5 pb-16 pt-32 text-center sm:px-8">
+    <p class="hero-fade inline-flex items-center gap-2 text-[14px] font-medium text-[#1F3E51]">
+      <span class="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true"></span>Available for freelance work
+    </p>
+
+    <h1 class="mt-8 font-serif text-[clamp(3.1rem,8.4vw,7.6rem)] font-normal leading-[0.94] tracking-[-0.025em]">
+      <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">Programmer at heart,</span></span>
+      <span class="block overflow-hidden pb-2"><span class="hero-line inline-block italic">web &amp; AI builder</span></span>
+      <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">by craft.</span></span>
+    </h1>
+
+    <p class="hero-fade mt-6 text-[13px] font-semibold uppercase tracking-[0.18em] text-[#5B6770]">Muhammad Ehtisham Naveed</p>
+
+    <p class="hero-fade mt-5 max-w-[46ch] text-[17px] leading-[1.7] text-[#5B6770]">
+      I build WooCommerce sites, run SEO and create AI automation for businesses in the UK, UAE and Pakistan.
+    </p>
+
+    <div class="hero-fade mt-9 flex flex-wrap justify-center gap-3">
+      <a href="#work" class="btn-primary group">See my work <span aria-hidden="true" class="ml-2 inline-block transition-transform duration-200 group-hover:translate-x-1">→</span></a>
+      <a href="#contact" class="btn-ghost">Get in touch</a>
     </div>
   </div>
 </section>

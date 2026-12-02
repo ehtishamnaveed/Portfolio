@@ -29,9 +29,14 @@ const offset = (el: HTMLElement, d = 80) => {
 };
 
 mm.add('(prefers-reduced-motion: no-preference)', () => {
-  // Hero: simple reveal of the left info column; the video plays vibrant
-  // with no overlay and is not animated by script.
-  gsap.from('.hero-info > *', { y: 30, autoAlpha: 0, duration: 0.9, stagger: 0.12, ease, scrollTrigger: { trigger: '.hero-info', start: 'top 85%', once: true } });
+  // Hero: video zooms in, the info box slides in from the left, the name lifts line by line,
+  // underlines draw left to right, then the menu drops in.
+  gsap.timeline({ defaults: { ease: 'expo.out' } })
+    .from('.hero-line', { yPercent: 110, duration: 1.2, stagger: 0.12 }, 0.3)
+    .from('.hero-tile', { scale: 0.8, autoAlpha: 0, duration: 1.1, stagger: 0.1 }, 0.6)
+    .from('.hero-fade', { y: 20, autoAlpha: 0, duration: 0.9, stagger: 0.1 }, 0.8)
+    .from('.nav-pill', { y: -60, autoAlpha: 0, duration: 0.9 }, 1.1);
+  gsap.to('.hero-tile', { yPercent: -18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
   // Headings (main-site animation, upgraded): text rises from a mask, then the underline grows left to right.
   gsap.utils.toArray<HTMLElement>('.heading-anim').forEach((h) => {

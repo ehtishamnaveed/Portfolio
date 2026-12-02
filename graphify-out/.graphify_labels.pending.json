@@ -1,0 +1,15 @@
+{
+  "0": "site.ts",
+  "1": "index.astro",
+  "2": "motion.ts",
+  "3": "scripts",
+  "4": "astro",
+  "5": "tsconfig.json",
+  "6": "package.json",
+  "7": "dependencies",
+  "8": "Contact.astro",
+  "9": "postcss@^8.5.32",
+  "10": "tailwind-merge@^3.7.0",
+  "11": "tailwindcss@^3.4.19",
+  "12": "tailwind.config.mjs"
+}
