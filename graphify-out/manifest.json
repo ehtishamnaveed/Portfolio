@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.astro": {
-    "mtime": 1796222771.8746617,
-    "seen": 1796222781.264457,
-    "ast_hash": "478089b6b9cd123d0c5e79ec55f9492f",
+    "mtime": 1796222876.7748091,
+    "seen": 1796222887.7444537,
+    "ast_hash": "ea07acb78e92e2a3bdc7a08cc1d01b74",
     "semantic_hash": ""
   },
   "src/components/Logos.astro": {
@@ -90,9 +90,9 @@
     "semantic_hash": ""
   },
   "src/scripts/motion.ts": {
-    "mtime": 1796222635.7205024,
-    "seen": 1796222647.2229412,
-    "ast_hash": "42671a4dad5e2384df70bf225f0e4b87",
+    "mtime": 1796222877.2088294,
+    "seen": 1796222887.7444835,
+    "ast_hash": "095470b67b16bfc96939045757dbec4d",
     "semantic_hash": ""
   },
   "tailwind.config.mjs": {

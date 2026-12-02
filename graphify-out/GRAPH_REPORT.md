@@ -1,17 +1,17 @@
 # Graph Report - Portfolio  (2026-12-02)
 
 ## Corpus Check
-- 18 files · ~6,941 words
+- 18 files · ~6,917 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .css 1)
 
 ## Summary
-- 69 nodes · 87 edges · 13 communities (9 shown, 4 thin omitted)
+- 68 nodes · 86 edges · 13 communities (8 shown, 5 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3b8d3d95`
+- Built from commit: `c9f71a90`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -24,7 +24,7 @@
 - tsconfig.json
 - package.json
 - dependencies
-- Contact.astro
+- clsx@^2.1.1
 - postcss@^8.5.32
 - tailwind-merge@^3.7.0
 - tailwindcss@^3.4.19
@@ -42,24 +42,25 @@
 10. `tailwind-merge` - 2 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `lenis@^1.3.27` --declares--> `lenis`  [EXTRACTED]
+  package.json → package.json  _Bridges community 7 → community 2_
 
 ## Import Cycles
 - None detected.
 
-## Communities (13 total, 4 thin omitted)
+## Communities (13 total, 5 thin omitted)
 
 ### Community 0 - "site.ts"
-Cohesion: 0.18
-Nodes (7): hi, stats, experience, marquee, Project, projects, services
+Cohesion: 0.17
+Nodes (8): b, s, contact, experience, marquee, Project, projects, services
 
 ### Community 1 - "index.astro"
-Cohesion: 0.20
-Nodes (5): tiles, btn, links, menu, Props
+Cohesion: 0.17
+Nodes (6): hi, stats, btn, links, menu, Props
 
 ### Community 2 - "motion.ts"
-Cohesion: 0.29
-Nodes (5): gsap@^3.15.0, lenis@^1.3.27, gsap, lenis, mm
+Cohesion: 0.33
+Nodes (4): gsap@^3.15.0, gsap, lenis, mm
 
 ### Community 3 - "scripts"
 Cohesion: 0.33
@@ -78,17 +79,13 @@ Cohesion: 0.50
 Nodes (3): description, name, version
 
 ### Community 7 - "dependencies"
-Cohesion: 0.40
-Nodes (5): dependencies, autoprefixer@^10.6.2, clsx@^2.1.1, autoprefixer, clsx
-
-### Community 8 - "Contact.astro"
 Cohesion: 0.50
-Nodes (3): b, s, contact
+Nodes (4): dependencies, autoprefixer@^10.6.2, lenis@^1.3.27, autoprefixer
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `astro/tsconfigs/strict`
   These have ≤1 connection - possible missing edges. (Counts symbols only; 29 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -97,7 +94,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.200) - this node is a cross-community bridge._
 - **What connects `astro/tsconfigs/strict` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
-- **Why does `lenis` connect `motion.ts` to `package.json`?**
+- **Why does `lenis` connect `motion.ts` to `package.json`, `dependencies`?**
   _High betweenness centrality (0.200) - this node is a cross-community bridge._
 - **Why does `scripts` connect `scripts` to `package.json`?**
-  _High betweenness centrality (0.127) - this node is a cross-community bridge._
+  _High betweenness centrality (0.129) - this node is a cross-community bridge._
