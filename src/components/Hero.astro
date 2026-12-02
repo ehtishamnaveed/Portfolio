@@ -9,17 +9,17 @@ const tiles = [
   { src: '/assets/logos/googlegemini.svg', alt: 'Google Gemini', cls: 'right-[30%] bottom-[9%] size-[64px] -rotate-6' },
 ];
 ---
-<section id="top" class="hero hero-grain relative flex min-h-[100dvh] items-center overflow-hidden bg-[#F4F1EA] text-[#0B1D26]">
+<section id="top" class="hero hero-grain relative flex h-[100dvh] items-center overflow-hidden bg-[#F4F1EA] text-[#0B1D26]">
   {tiles.map((t) => (
     <img src={t.src} alt={t.alt} loading="eager" decoding="async" class={`hero-tile absolute hidden rounded-[22px] bg-white p-4 shadow-[0_18px_40px_-18px_rgba(11,29,38,0.35)] md:block ${t.cls}`} />
   ))}
 
-  <div class="relative mx-auto flex w-full max-w-[1280px] flex-col items-center px-5 pb-16 pt-32 text-center sm:px-8">
+  <div class="relative mx-auto flex w-full max-w-[1280px] flex-col items-center justify-center px-5 pb-6 pt-28 text-center sm:px-8">
     <p class="hero-fade inline-flex items-center gap-2 text-[14px] font-medium text-[#1F3E51]">
       <span class="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true"></span>Available for freelance work
     </p>
 
-    <h1 class="mt-8 text-[clamp(2.8rem,7.4vw,6.6rem)] font-bold leading-[0.98] tracking-[-0.045em]">
+    <h1 class="mt-8 text-[clamp(2.6rem,min(7.4vw,12.5vh),6.2rem)] font-bold leading-[0.98] tracking-[-0.045em]">
       <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">Programmer at heart,</span></span>
       <span class="block overflow-hidden pb-2"><span class="hero-line inline-block text-[#3B6F90]">web &amp; AI builder</span></span>
       <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">by craft.</span></span>
@@ -31,7 +31,7 @@ const tiles = [
       I build WooCommerce sites, run SEO and create AI automation for businesses in the UK, UAE and Pakistan.
     </p>
 
-    <div class="hero-fade mt-9 flex flex-wrap justify-center gap-3">
+    <div class="hero-fade mt-7 flex flex-wrap justify-center gap-3">
       <a href="#work" class="btn-primary group">See my work <span aria-hidden="true" class="ml-2 inline-block transition-transform duration-200 group-hover:translate-x-1">→</span></a>
       <a href="#contact" class="btn-ghost">Get in touch</a>
     </div>

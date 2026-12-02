@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "src/components/About.astro": {
-    "mtime": 1796205938.4799538,
-    "seen": 1796222544.7622838,
-    "ast_hash": "a9fb9293d3a19d79822afeece88dfa93",
+    "mtime": 1796222771.8723116,
+    "seen": 1796222781.2644277,
+    "ast_hash": "ba0ff2f590b385ab6c58278edfd670cc",
     "semantic_hash": ""
   },
   "src/components/Contact.astro": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.astro": {
-    "mtime": 1796222688.315141,
-    "seen": 1796222694.495371,
-    "ast_hash": "58b180ea1eadc7397de48329ccfc64a7",
+    "mtime": 1796222771.8746617,
+    "seen": 1796222781.264457,
+    "ast_hash": "478089b6b9cd123d0c5e79ec55f9492f",
     "semantic_hash": ""
   },
   "src/components/Logos.astro": {
@@ -84,9 +84,9 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1796205840.9430895,
-    "seen": 1796222544.76231,
-    "ast_hash": "4912b0e1e3f7554a18bd9edc3948972a",
+    "mtime": 1796222771.8719769,
+    "seen": 1796222781.264507,
+    "ast_hash": "76566d3d3da3d1fd1eaafe63e6329921",
     "semantic_hash": ""
   },
   "src/scripts/motion.ts": {
