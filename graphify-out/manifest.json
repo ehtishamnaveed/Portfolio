@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "src/components/About.astro": {
-    "mtime": 1796226989.2422662,
-    "seen": 1796227993.999542,
-    "ast_hash": "301dcd69d1fdebf29840ebc2af2280ad",
+    "mtime": 1796228640.8552096,
+    "seen": 1796228650.5914588,
+    "ast_hash": "b53a09e3c9221499b0c17baed1d613f3",
     "semantic_hash": ""
   },
   "src/components/Contact.astro": {
