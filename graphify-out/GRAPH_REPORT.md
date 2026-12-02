@@ -1,7 +1,7 @@
 # Graph Report - Portfolio  (2026-12-02)
 
 ## Corpus Check
-- 18 files · ~6,917 words
+- 18 files · ~7,096 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .css 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c9f71a90`
+- Built from commit: `17003948`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,15 +35,15 @@
 3. `lenis` - 3 edges
 4. `astro` - 3 edges
 5. `@astrojs/tailwind` - 3 edges
-6. `experience` - 2 edges
+6. `contact` - 2 edges
 7. `projects` - 2 edges
 8. `services` - 2 edges
-9. `tailwind-merge@^3.7.0` - 2 edges
-10. `tailwind-merge` - 2 edges
+9. `experience` - 2 edges
+10. `tailwind-merge@^3.7.0` - 2 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `lenis@^1.3.27` --declares--> `lenis`  [EXTRACTED]
-  package.json → package.json  _Bridges community 7 → community 2_
+  package.json → package.json  _Bridges community 2 → community 7_
 
 ## Import Cycles
 - None detected.

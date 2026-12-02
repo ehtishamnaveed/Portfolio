@@ -18,33 +18,33 @@
     "semantic_hash": ""
   },
   "src/components/About.astro": {
-    "mtime": 1796222771.8723116,
-    "seen": 1796222781.2644277,
-    "ast_hash": "ba0ff2f590b385ab6c58278edfd670cc",
+    "mtime": 1796226989.2422662,
+    "seen": 1796227993.999542,
+    "ast_hash": "301dcd69d1fdebf29840ebc2af2280ad",
     "semantic_hash": ""
   },
   "src/components/Contact.astro": {
-    "mtime": 1796205840.9403908,
-    "seen": 1796222544.7622867,
-    "ast_hash": "df8a16f47186c773c36066b14287f9e8",
+    "mtime": 1796227430.3120492,
+    "seen": 1796227993.9995463,
+    "ast_hash": "52d176cb2331980eee7c75be68fbaeb9",
     "semantic_hash": ""
   },
   "src/components/Experience.astro": {
-    "mtime": 1796205212.2843738,
-    "seen": 1796222544.7622888,
-    "ast_hash": "4d7c8f42da422a3c0bd203b703e7eec1",
+    "mtime": 1796226989.2392662,
+    "seen": 1796227993.9995496,
+    "ast_hash": "ae32485528bf3d3797fb4a411dd40639",
     "semantic_hash": ""
   },
   "src/components/FeaturedProjects.astro": {
-    "mtime": 1796205236.8451617,
-    "seen": 1796222544.7622917,
+    "mtime": 1796226836.6573222,
+    "seen": 1796227993.9995527,
     "ast_hash": "54a5e8937046b8d08e4f4afa96f76ffe",
     "semantic_hash": ""
   },
   "src/components/Hero.astro": {
-    "mtime": 1796223508.9276507,
-    "seen": 1796223514.9454684,
-    "ast_hash": "3e7f1bb994d628c56ab4dd3b42e4ec47",
+    "mtime": 1796226951.1201992,
+    "seen": 1796227993.999556,
+    "ast_hash": "4d12d3fedbebfd2a715b8f596801f962",
     "semantic_hash": ""
   },
   "src/components/Logos.astro": {
@@ -72,27 +72,27 @@
     "semantic_hash": ""
   },
   "src/data/site.ts": {
-    "mtime": 1796221716.7963173,
-    "seen": 1796222544.7623057,
-    "ast_hash": "e3bc02d837affcfd1cd17891e359be21",
+    "mtime": 1796227985.7696226,
+    "seen": 1796227993.9995716,
+    "ast_hash": "0a0ba7c99edf12c896aa42162771299c",
     "semantic_hash": ""
   },
   "src/layouts/Layout.astro": {
-    "mtime": 1796205840.942575,
-    "seen": 1796222544.7623081,
-    "ast_hash": "56ae8dbe95ae880ccfcd9cd017a135cb",
+    "mtime": 1796225821.3304904,
+    "seen": 1796227993.9995742,
+    "ast_hash": "4fd88db6749e6b89c45f71d060ca3c96",
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1796222816.8319976,
-    "seen": 1796222825.683948,
+    "mtime": 1796223778.9391627,
+    "seen": 1796227993.999577,
     "ast_hash": "794f208ce234f8c2a91add3c15c08273",
     "semantic_hash": ""
   },
   "src/scripts/motion.ts": {
-    "mtime": 1796222877.2088294,
-    "seen": 1796222887.7444835,
-    "ast_hash": "095470b67b16bfc96939045757dbec4d",
+    "mtime": 1796227044.9748533,
+    "seen": 1796227993.99958,
+    "ast_hash": "2e76c7741d2d85f402818ec5ee9c4d0d",
     "semantic_hash": ""
   },
   "tailwind.config.mjs": {
@@ -870,9 +870,51 @@
     "semantic_hash": ""
   },
   "public/assets/hero-wood.png": {
-    "mtime": 1796223387.3912706,
-    "seen": 1796223393.9175723,
+    "mtime": 1796225909.3650217,
+    "seen": 1796227993.9997673,
     "ast_hash": "da0d345798cf1263fa2419dc7eb90e38",
+    "semantic_hash": ""
+  },
+  "public/assets/hero-dots.png": {
+    "mtime": 1796224651.381226,
+    "seen": 1796227993.9997516,
+    "ast_hash": "91fde08a1d0de2ec700aab463979ebd3",
+    "semantic_hash": ""
+  },
+  "public/assets/hero-glass.png": {
+    "mtime": 1796223916.0697155,
+    "seen": 1796227993.9997544,
+    "ast_hash": "f800f494b8c1b2864cde27e80dc3349c",
+    "semantic_hash": ""
+  },
+  "public/assets/hero-torus.png": {
+    "mtime": 1796225821.2502098,
+    "seen": 1796227993.9997647,
+    "ast_hash": "f93c39333948c9279cc8fad05316febf",
+    "semantic_hash": ""
+  },
+  "public/assets/projects/theaiblueprint.webp": {
+    "mtime": 1796227983.032495,
+    "seen": 1796227993.9999197,
+    "ast_hash": "c992721bba351bfd1bbd6beec329ba8f",
+    "semantic_hash": ""
+  },
+  "public/assets/tardis-rotate.gif": {
+    "mtime": 1796224030.8709097,
+    "seen": 1796227993.9999244,
+    "ast_hash": "c41a00d6286df7af572bb00bbf1ecec3",
+    "semantic_hash": ""
+  },
+  "public/assets/time-machine-booth.png": {
+    "mtime": 1796223916.0645106,
+    "seen": 1796227993.9999266,
+    "ast_hash": "3b5eb5885e6ae3be848bdeb259323ccf",
+    "semantic_hash": ""
+  },
+  "public/favicon.svg": {
+    "mtime": 1796225821.2540295,
+    "seen": 1796227993.9999285,
+    "ast_hash": "88084c30b1c3304b6b468f53eb6f6ae8",
     "semantic_hash": ""
   },
   "package-lock.json": {

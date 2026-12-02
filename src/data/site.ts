@@ -24,6 +24,18 @@ export const projects: Project[] = [
     tint: "#E3EBF1",
   },
   {
+    id: "aiblueprint",
+    logos: ["wordpress","elementor","php"],
+    title: "AI strategy consultancy website",
+    kind: "The AI Blueprint",
+    desc: "A website for an AI strategy consultancy. I built its service pages, a case study layout for public-sector work and an enquiry form that routes by topic.",
+    did: ["Service pages for three advisory lines", "Case study layout for public-sector and regulated work", "Enquiry form that routes by topic", "Smooth scrolling and scroll-triggered animation"],
+    image: "/assets/projects/theaiblueprint.webp",
+    stack: ["WordPress", "Elementor Pro", "Lenis", "Scroll animation"],
+    url: "https://theaiblueprint.net", urlLabel: "Visit site",
+    tint: "#0F0F2E",
+  },
+  {
     id: "gemini-live",
     logos: ["electron","nodedotjs","googlegemini","claude","typescript"],
     title: "Voice-first AI desktop assistant",
