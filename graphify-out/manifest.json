@@ -84,9 +84,9 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1796222771.8719769,
-    "seen": 1796222781.264507,
-    "ast_hash": "76566d3d3da3d1fd1eaafe63e6329921",
+    "mtime": 1796222816.8319976,
+    "seen": 1796222825.683948,
+    "ast_hash": "794f208ce234f8c2a91add3c15c08273",
     "semantic_hash": ""
   },
   "src/scripts/motion.ts": {
