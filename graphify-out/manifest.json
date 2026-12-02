@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.astro": {
-    "mtime": 1796222972.3192894,
-    "seen": 1796222983.2835658,
-    "ast_hash": "fe19457ccf0d74fdb5dacf0ce7319197",
+    "mtime": 1796223208.1543446,
+    "seen": 1796223217.0516503,
+    "ast_hash": "843c94e287d33659a738b287587ab50b",
     "semantic_hash": ""
   },
   "src/components/Logos.astro": {
@@ -861,6 +861,12 @@
     "mtime": 1796222429.824778,
     "seen": 1796222544.762602,
     "ast_hash": "301aa4c3d5ed23f6696d5b6e5ae2097d",
+    "semantic_hash": ""
+  },
+  "public/assets/hero-coil.png": {
+    "mtime": 1796223203.9972975,
+    "seen": 1796223217.0518365,
+    "ast_hash": "8f0fd610c27652d3f79f73ad1ac8d652",
     "semantic_hash": ""
   },
   "package-lock.json": {
