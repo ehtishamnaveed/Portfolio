@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.astro": {
-    "mtime": 1796223311.5221863,
-    "seen": 1796223320.125706,
-    "ast_hash": "9c34d0e6ed09cc65689584c5679390af",
+    "mtime": 1796223387.435244,
+    "seen": 1796223393.91728,
+    "ast_hash": "2020a92403de6f37ac3d386fbf777e29",
     "semantic_hash": ""
   },
   "src/components/Logos.astro": {
@@ -867,6 +867,12 @@
     "mtime": 1796223203.9972975,
     "seen": 1796223217.0518365,
     "ast_hash": "8f0fd610c27652d3f79f73ad1ac8d652",
+    "semantic_hash": ""
+  },
+  "public/assets/hero-wood.png": {
+    "mtime": 1796223387.3912706,
+    "seen": 1796223393.9175723,
+    "ast_hash": "da0d345798cf1263fa2419dc7eb90e38",
     "semantic_hash": ""
   },
   "package-lock.json": {
