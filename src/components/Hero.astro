@@ -1,17 +1,17 @@
 ---
-// Editorial hero: oversized serif statement on warm paper grain, with project thumbnails
-// scattered around it. Adapted for a developer portfolio (no brand logo, real project shots).
+// Editorial hero: oversized bold statement on paper grain, with tech-stack logo chips scattered around it.
 const tiles = [
-  { src: '/assets/projects/spc.webp', alt: 'Smart Property Checks', cls: 'left-[4%] top-[16%] w-[13vw] max-w-[190px] -rotate-3' },
-  { src: '/assets/projects/luminor.webp', alt: 'Luminor Case', cls: 'right-[5%] top-[12%] w-[12vw] max-w-[180px] rotate-2' },
-  { src: '/assets/projects/gemini-live.webp', alt: 'Gemini Live', cls: 'left-[10%] bottom-[12%] w-[11vw] max-w-[160px] rotate-2' },
-  { src: '/assets/projects/tpf-studio.webp', alt: 'TPF Studio', cls: 'right-[9%] bottom-[16%] w-[15vw] max-w-[230px] -rotate-2' },
-  { src: '/assets/projects/pakimtehan-ai-posters.webp', alt: 'Pakimtehan AI posters', cls: 'left-[27%] top-[7%] w-[8vw] max-w-[120px] rotate-3' },
+  { src: '/assets/logos/woocommerce.svg', alt: 'WooCommerce', cls: 'left-[5%] top-[18%] size-[88px] -rotate-6' },
+  { src: '/assets/logos/wordpress.svg', alt: 'WordPress', cls: 'right-[7%] top-[14%] size-[96px] rotate-6' },
+  { src: '/assets/logos/python.svg', alt: 'Python', cls: 'left-[14%] bottom-[16%] size-[80px] rotate-3' },
+  { src: '/assets/logos/react.svg', alt: 'React', cls: 'right-[13%] bottom-[20%] size-[84px] -rotate-3' },
+  { src: '/assets/logos/astro.svg', alt: 'Astro', cls: 'left-[28%] top-[8%] size-[64px] rotate-6' },
+  { src: '/assets/logos/googlegemini.svg', alt: 'Google Gemini', cls: 'right-[30%] bottom-[9%] size-[64px] -rotate-6' },
 ];
 ---
 <section id="top" class="hero hero-grain relative flex min-h-[100dvh] items-center overflow-hidden bg-[#F4F1EA] text-[#0B1D26]">
   {tiles.map((t) => (
-    <img src={t.src} alt={t.alt} loading="eager" decoding="async" class={`hero-tile absolute hidden rounded-[14px] object-cover shadow-[0_18px_40px_-18px_rgba(11,29,38,0.45)] md:block ${t.cls}`} />
+    <img src={t.src} alt={t.alt} loading="eager" decoding="async" class={`hero-tile absolute hidden rounded-[22px] bg-white p-4 shadow-[0_18px_40px_-18px_rgba(11,29,38,0.35)] md:block ${t.cls}`} />
   ))}
 
   <div class="relative mx-auto flex w-full max-w-[1280px] flex-col items-center px-5 pb-16 pt-32 text-center sm:px-8">
@@ -19,9 +19,9 @@ const tiles = [
       <span class="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true"></span>Available for freelance work
     </p>
 
-    <h1 class="mt-8 font-serif text-[clamp(3.1rem,8.4vw,7.6rem)] font-normal leading-[0.94] tracking-[-0.025em]">
+    <h1 class="mt-8 text-[clamp(2.8rem,7.4vw,6.6rem)] font-bold leading-[0.98] tracking-[-0.045em]">
       <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">Programmer at heart,</span></span>
-      <span class="block overflow-hidden pb-2"><span class="hero-line inline-block italic">web &amp; AI builder</span></span>
+      <span class="block overflow-hidden pb-2"><span class="hero-line inline-block text-[#3B6F90]">web &amp; AI builder</span></span>
       <span class="block overflow-hidden pb-2"><span class="hero-line inline-block">by craft.</span></span>
     </h1>
 
