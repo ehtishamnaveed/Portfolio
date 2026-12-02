@@ -1,6 +1,6 @@
 // Single source for portfolio content. No em-dashes in visible copy.
 export const contact = {
-  email: "pakimtehan@gmail.com",
+  email: "m.ehtisham.naveed@gmail.com",
   github: "https://github.com/ehtishamnaveed",
   linkedin: "https://www.linkedin.com/in/ehtishamnaveed/",
 };
