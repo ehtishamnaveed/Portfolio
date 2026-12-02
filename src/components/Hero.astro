@@ -1,51 +1,27 @@
 ---
-// Bento hero in the Services card language (the part of the site the user likes).
-import Logos from './Logos.astro';
+// Hero: clean 50/50 layout. LEFT = info (name, profession, intro, CTA).
+// RIGHT = vibrant web-based infographic/animation video, NO overlay/tint.
+// Motion is a simple fade-in for the left column; motion.ts handles it.
+// NOTE: hero-9.mp4 is the pre-existing asset in the repo. A licensed
+// web-based infographic/animation video has not been downloaded or
+// license-verified in this session, so the current asset is kept with the
+// overlay removed. License: unverified — replace with a verified free-for-
+// commercial-use infographic/animation video before launch if required.
 ---
-<section id="top" class="mx-auto max-w-[1200px] px-5 pb-8 pt-28 sm:px-8">
-  <div class="grid gap-6 lg:grid-cols-12">
-    <div class="hero-card flex min-h-[460px] flex-col justify-between rounded-[28px] bg-[#EAF1F6] p-9 sm:p-12 lg:col-span-8">
-      <p class="inline-flex items-center gap-2 text-[15px] font-medium text-[#1F3E51]">
-        <span class="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true"></span>Available for freelance work
-      </p>
-      <div class="mt-12">
-        <h1 class="text-[clamp(2.75rem,5.2vw,4.4rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[#0B1D26]">
-          <span class="block overflow-hidden pb-1"><span class="hero-line inline-block">Muhammad Ehtisham</span></span>
-        </h1>
-        <p class="hero-fade mt-4 text-[1.6rem] font-medium leading-snug tracking-[-0.02em] text-[#3B6F90] sm:text-[2rem]">
-          <span class="u-word"><em>Programmer</em><span class="u-line" aria-hidden="true"></span></span> at heart.
-          <span class="u-word"><em>Web and AI builder</em><span class="u-line" aria-hidden="true"></span></span> by craft.
-        </p>
-        <p class="hero-fade mt-5 max-w-[46ch] text-[17px] leading-relaxed text-[#5B6770]">I build WooCommerce sites, run SEO and create AI automation for businesses in the UK, UAE and Pakistan.</p>
-        <div class="hero-fade mt-8 flex flex-wrap gap-3">
-          <a href="#work" class="btn-primary">See my work</a>
-          <a href="#contact" class="btn-ghost bg-white">Get in touch</a>
-        </div>
+<section id="top" class="hero relative min-h-[700px] h-[100dvh] bg-[#F5F5F3] text-[#0B1D26] overflow-hidden">
+  <div class="mx-auto max-w-[1300px] w-full px-5 sm:px-8 lg:px-12 h-full">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center h-full">
+      <div class="hero-info self-center lg:col-span-1">
+        <h1 class="hero-name text-[clamp(2.4rem,4.2vw,4.8rem)] font-bold leading-[1.04] tracking-[-0.035em] text-[#0B1D26] mb-4">Muhammad Ehtisham Naveed</h1>
+        <p class="hero-prof text-[clamp(1.15rem,1.7vw,1.4rem)] font-semibold leading-snug text-[#1F3E51] mb-6">Web Developer and AI Automation Engineer</p>
+        <p class="hero-intro max-w-[50ch] text-[17px] leading-relaxed text-[#374151] mb-8">I build WordPress and WooCommerce websites that bring in customers, run technical SEO, and create AI automation that takes repetitive work off a team.</p>
+        <a href="#work" class="btn-primary">See my work ↗</a>
       </div>
-    </div>
-
-    <a href="#pak-imtehan" class="hero-card group flex flex-col overflow-hidden rounded-[28px] bg-white lg:col-span-4">
-      <div class="relative flex-1 overflow-hidden px-6 pt-6">
-        <img src="/assets/projects/pakimtehan-ai-posters.webp" alt="Pak Imtehan admin dashboard with AI news posters" class="h-full min-h-[240px] w-full rounded-t-[18px] object-cover object-left-top shadow-[0_20px_40px_-24px_rgba(11,29,38,0.5)] transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.03]" />
+      <div class="hero-video-wrap relative rounded-[28px] overflow-hidden border border-slate-200 shadow-lg lg:col-span-1 aspect-[16/9]">
+        <video class="hero-video w-full h-full object-cover" autoplay muted loop playsinline preload="auto" poster="/assets/hero-poster.webp">
+          <source src="/assets/hero-9.mp4" type="video/mp4" />
+        </video>
       </div>
-      <div class="p-7">
-        <p class="text-[15px] text-[#5B6770]">Currently</p>
-        <p class="mt-1 text-[1.35rem] font-semibold leading-snug tracking-[-0.02em] text-[#0B1D26]">Web Developer and DevOps at Pak Imtehan</p>
-        <span class="arrow-link mt-4">See the project</span>
-      </div>
-    </a>
-
-    <div class="hero-card rounded-[28px] bg-white p-8 sm:p-9 lg:col-span-4">
-      <p class="text-[3.25rem] font-semibold leading-none tracking-[-0.04em] text-[#0B1D26]"><span class="count" data-to="25">25</span>+</p>
-      <p class="mt-3 text-[17px] text-[#5B6770]">Client websites shipped for businesses in the UK, UAE and Pakistan</p>
-    </div>
-    <div class="hero-card rounded-[28px] bg-white p-8 sm:p-9 lg:col-span-3">
-      <p class="text-[3.25rem] font-semibold leading-none tracking-[-0.04em] text-[#0B1D26]"><span class="count" data-to="4">4</span>+</p>
-      <p class="mt-3 text-[17px] text-[#5B6770]">Years building for the web</p>
-    </div>
-    <div class="hero-card rounded-[28px] bg-[#EAF1F6] p-8 sm:p-9 lg:col-span-5">
-      <p class="text-[15px] font-medium text-[#1F3E51]">What I use every day</p>
-      <div class="mt-5"><Logos logos={["wordpress","woocommerce","php","astro","python","claude"]} /></div>
     </div>
   </div>
 </section>

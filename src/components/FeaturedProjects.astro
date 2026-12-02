@@ -5,21 +5,21 @@ import { projects } from '../data/site';
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <section id="work" class="work">
-  <div class="work-stage mx-auto flex max-w-[1200px] flex-col px-5 py-20 sm:px-8 md:h-[100dvh] md:pb-8 md:pt-24">
+  <div class="work-stage mx-auto flex max-w-[1200px] flex-col px-5 py-20 sm:px-8 md:h-[100dvh] md:pb-6 md:pt-20">
     <div class="flex items-end justify-between gap-6">
       <SectionHeading text="Selected work" />
       <p class="hidden pb-4 text-[15px] tabular-nums text-[#5B6770] md:block"><span class="work-count">01</span> / {pad(projects.length)}</p>
     </div>
 
-    <div class="slides relative mt-10 grid gap-6 md:mt-8 md:block md:flex-1">
+    <div class="slides relative mt-10 grid gap-6 md:mt-5 md:block md:min-h-0 md:flex-1">
       {projects.map((p, i) => (
         <article id={p.id} class={`slide grid overflow-hidden rounded-[28px] md:absolute md:inset-0 lg:grid-cols-12 ${i % 2 === 0 ? 'bg-[#EAF1F6]' : 'bg-white'}`}>
-          <div class="slide-copy flex flex-col justify-center p-9 sm:p-12 lg:col-span-5">
+          <div class="slide-copy flex min-h-0 flex-col justify-center p-8 sm:p-10 lg:col-span-5">
             <p class="text-[15px] font-medium text-[#3B6F90]">{p.kind}</p>
-            <h3 class="mt-2 text-[2rem] font-semibold leading-[1.1] tracking-[-0.025em] text-[#0B1D26] sm:text-[2.5rem]">{p.title}</h3>
-            <p class="mt-4 max-w-[44ch] text-[17px] leading-relaxed text-[#5B6770]">{p.desc}</p>
-            <div class="mt-8"><Logos logos={p.logos} /></div>
-            {p.url && <a href={p.url} target="_blank" rel="noopener" class="arrow-link mt-8">{p.urlLabel}</a>}
+            <h3 class="mt-2 text-[clamp(1.6rem,2.6vw,2.25rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-[#0B1D26]">{p.title}</h3>
+            <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed text-[#5B6770]">{p.desc}</p>
+            <div class="slide-logos mt-6"><Logos logos={p.logos} size="sm" /></div>
+            {p.url && <a href={p.url} target="_blank" rel="noopener" class="arrow-link mt-6">{p.urlLabel}</a>}
           </div>
           <div class="slide-media relative min-h-[260px] lg:col-span-7">
             <img src={p.image} alt={`${p.title} screenshot`} loading={i < 2 ? 'eager' : 'lazy'} class="slide-img absolute left-6 right-0 top-6 h-[calc(100%-1.5rem)] w-[calc(100%-1.5rem)] rounded-tl-[18px] object-cover object-left-top shadow-[0_30px_60px_-30px_rgba(11,29,38,0.55)] lg:left-0 lg:top-12 lg:h-[calc(100%-3rem)] lg:w-full" />

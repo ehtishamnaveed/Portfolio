@@ -1,28 +1,37 @@
 ---
 import SectionHeading from './SectionHeading.astro';
-const facts = [
-  { k: "Based in", v: "Islamabad, Pakistan" },
-  { k: "Experience", v: "4+ years, 25+ client sites" },
-  { k: "Clients in", v: "UK, UAE and Pakistan" },
-  { k: "Focus", v: "WooCommerce, SEO, AI automation" },
+// Statement words; words in `hi` are shown in steel blue.
+const statement = "I build websites that bring in customers, and AI tools that take repetitive work off a team.";
+const hi = new Set(["websites", "customers,", "AI", "tools"]);
+const stats = [
+  { n: 25, s: "+", k: "Client websites shipped" },
+  { n: 2, s: "+", k: "Years building for the web" },
+  { n: 7, s: "", k: "Live projects" },
+  { n: 3, s: "", k: "Countries: UK, UAE, PK" },
 ];
 ---
 <section id="about" class="about relative">
-  <div class="relative mx-auto grid max-w-[1100px] gap-12 px-5 py-24 sm:px-8 lg:grid-cols-12 lg:gap-16">
-    <div class="lg:col-span-7">
-      <SectionHeading text="About me" />
-      <div class="about-text mt-8 space-y-4 text-[17px] leading-relaxed text-[#5B6770]">
-        <p>I'm a web developer from Islamabad. I spent two years at Dynamic Leo building WordPress and WooCommerce sites for clients in the UAE, UK and Pakistan, and grew from developer to lead.</p>
-        <p>Today I focus on two things: websites that bring in customers, where I handle the build, the SEO and the lead tracking, and AI automation that takes repetitive work off a team, like daily content and social posting.</p>
+  <div class="mx-auto max-w-[1100px] px-5 py-24 sm:px-8">
+    <SectionHeading text="About me" />
+
+    <p class="scrub-text mt-10 max-w-[34ch] text-[clamp(1.6rem,2.6vw,2.15rem)] font-medium leading-[1.3] tracking-[-0.02em]">
+      {statement.split(' ').map((w) => <span class={`scrub-word ${hi.has(w) ? 'text-[#3B6F90]' : 'text-[#0B1D26]'}`}>{w} </span>)}
+    </p>
+
+    <div class="mt-12 grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-14">
+      <div class="about-text space-y-4 text-[17px] leading-[1.7] text-[#5B6770] lg:col-span-6">
+        <p>I'm a web developer from Islamabad. I spent two years at <span class="font-medium text-[#0B1D26]">Dynamic Leo</span> building WordPress and WooCommerce sites for clients in the UAE, and grew from developer to lead.</p>
+        <p>Today I handle the build, the SEO and the lead tracking for <span class="font-medium text-[#0B1D26]">Smart Property Checks</span>, and the dashboard and AI content automation for <span class="font-medium text-[#0B1D26]">Pak Imtehan</span>.</p>
+        <a href="#contact" class="arrow-link pt-1">Work with me</a>
       </div>
+      <dl class="about-facts grid grid-cols-2 gap-3 lg:col-span-6">
+        {stats.map((s, i) => (
+          <div class={`fact rounded-[20px] px-6 py-5 ${i === 0 || i === 3 ? 'bg-white' : 'bg-[#EAF1F6]'}`}>
+            <dd class="text-[2.25rem] font-semibold leading-none tracking-[-0.03em] text-[#0B1D26]"><span class="count" data-to={s.n}>{s.n}</span>{s.s}</dd>
+            <dt class="mt-2 text-[14px] leading-snug text-[#5B6770]">{s.k}</dt>
+          </div>
+        ))}
+      </dl>
     </div>
-    <dl class="about-facts self-end rounded-[28px] bg-white px-8 py-3 lg:col-span-5">
-      {facts.map((f) => (
-        <div class="fact flex items-baseline justify-between gap-6 py-4">
-          <dt class="text-[15px] text-[#5B6770]">{f.k}</dt>
-          <dd class="text-right text-[17px] font-semibold text-[#0B1D26]">{f.v}</dd>
-        </div>
-      ))}
-    </dl>
   </div>
 </section>
