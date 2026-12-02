@@ -1,0 +1,13 @@
+---
+// White logo tiles, the style used on the service cards.
+const { logos = [], size = "md" } = Astro.props;
+const box = size === "sm" ? "h-11 w-11 rounded-xl" : "h-14 w-14 rounded-2xl";
+const img = size === "sm" ? "h-[22px] w-[22px]" : "h-7 w-7";
+---
+<ul class="flex flex-wrap gap-3">
+  {logos.map((l) => (
+    <li class={`logo-tile grid place-items-center bg-white shadow-[0_6px_16px_-8px_rgba(11,29,38,0.25)] ${box}`}>
+      <img src={`/assets/logos/${l}.svg`} alt={l} width="28" height="28" class={img} loading="lazy" />
+    </li>
+  ))}
+</ul>

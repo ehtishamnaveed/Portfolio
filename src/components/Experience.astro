@@ -1,0 +1,26 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import { experience } from '../data/site';
+---
+<section id="experience" class="mx-auto max-w-[1100px] px-5 py-24 sm:px-8">
+  <SectionHeading text="Experience" />
+  <div class="timeline relative mt-14 pl-8 sm:pl-12">
+    <span class="timeline-track absolute left-[7px] top-2 bottom-2 w-px bg-slate-300" aria-hidden="true"></span>
+    <span class="timeline-fill absolute left-[7px] top-2 bottom-2 w-px origin-top bg-[#1F3E51]" aria-hidden="true"></span>
+    <ol class="space-y-16">
+      {experience.map((e) => (
+        <li class="tl-item relative grid gap-3 md:grid-cols-[10rem_1fr] md:gap-10">
+          <span class="tl-dot absolute -left-8 top-1.5 h-[15px] w-[15px] rounded-full border-[3px] border-[#F5F5F3] bg-[#1F3E51] ring-1 ring-[#1F3E51] sm:-left-12" aria-hidden="true"></span>
+          <p class="text-[15px] tabular-nums text-[#5B6770] md:pt-3">{e.period}</p>
+          <div>
+            <h3 class="text-[2rem] font-semibold leading-tight tracking-[-0.025em] text-[#0B1D26]">{e.role}</h3>
+            <p class="mt-1 text-[17px] font-medium text-[#3B6F90]">{e.org}</p>
+            <ul class="mt-4 max-w-[62ch] space-y-2 text-[17px] leading-relaxed text-[#5B6770]">
+              {e.points.map((pt) => <li>{pt}</li>)}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

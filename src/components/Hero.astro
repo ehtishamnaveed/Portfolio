@@ -1,116 +1,51 @@
 ---
-// Hero.astro - Flagship Light Hero Section with Interactive Kinetic Canvas
-import InteractiveHeroCanvas from './InteractiveHeroCanvas.astro';
+// Bento hero in the Services card language (the part of the site the user likes).
+import Logos from './Logos.astro';
 ---
-
-<section class="relative min-h-[92vh] pt-32 pb-20 flex flex-col justify-center items-center overflow-hidden bg-white">
-  <!-- Interactive Kinetic Canvas Layer -->
-  <InteractiveHeroCanvas />
-
-  <!-- Subtle Ambient Glows -->
-  <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-gradient-to-tr from-blue-100/40 to-indigo-100/30 rounded-full blur-3xl pointer-events-none -z-1"></div>
-
-  <div class="relative z-10 max-w-5xl mx-auto px-6 text-center flex flex-col items-center">
-    <!-- Status Badge -->
-    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200/90 text-slate-700 text-xs font-semibold shadow-xs mb-8 hover:border-blue-300 transition-colors">
-      <span class="flex h-2 w-2 relative">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-      </span>
-      <span>Islamabad, Pakistan & Remote Worldwide</span>
-      <span class="text-slate-300">|</span>
-      <span class="text-blue-600 font-bold">Dynamic Leo (Jan 2025 – Present)</span>
+<section id="top" class="mx-auto max-w-[1200px] px-5 pb-8 pt-28 sm:px-8">
+  <div class="grid gap-6 lg:grid-cols-12">
+    <div class="hero-card flex min-h-[460px] flex-col justify-between rounded-[28px] bg-[#EAF1F6] p-9 sm:p-12 lg:col-span-8">
+      <p class="inline-flex items-center gap-2 text-[15px] font-medium text-[#1F3E51]">
+        <span class="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true"></span>Available for freelance work
+      </p>
+      <div class="mt-12">
+        <h1 class="text-[clamp(2.75rem,5.2vw,4.4rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[#0B1D26]">
+          <span class="block overflow-hidden pb-1"><span class="hero-line inline-block">Muhammad Ehtisham</span></span>
+        </h1>
+        <p class="hero-fade mt-4 text-[1.6rem] font-medium leading-snug tracking-[-0.02em] text-[#3B6F90] sm:text-[2rem]">
+          <span class="u-word"><em>Programmer</em><span class="u-line" aria-hidden="true"></span></span> at heart.
+          <span class="u-word"><em>Web and AI builder</em><span class="u-line" aria-hidden="true"></span></span> by craft.
+        </p>
+        <p class="hero-fade mt-5 max-w-[46ch] text-[17px] leading-relaxed text-[#5B6770]">I build WooCommerce sites, run SEO and create AI automation for businesses in the UK, UAE and Pakistan.</p>
+        <div class="hero-fade mt-8 flex flex-wrap gap-3">
+          <a href="#work" class="btn-primary">See my work</a>
+          <a href="#contact" class="btn-ghost bg-white">Get in touch</a>
+        </div>
+      </div>
     </div>
 
-    <!-- Main Title -->
-    <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-slate-950 tracking-tight leading-[1.1] mb-6 max-w-4xl">
-      Muhammad Ehtisham
-      <span class="block text-2xl sm:text-4xl md:text-5xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-slate-800 mt-2">
-        Programmer at Heart. Architect by Craft.
-      </span>
-    </h1>
+    <a href="#pak-imtehan" class="hero-card group flex flex-col overflow-hidden rounded-[28px] bg-white lg:col-span-4">
+      <div class="relative flex-1 overflow-hidden px-6 pt-6">
+        <img src="/assets/projects/pakimtehan-ai-posters.webp" alt="Pak Imtehan admin dashboard with AI news posters" class="h-full min-h-[240px] w-full rounded-t-[18px] object-cover object-left-top shadow-[0_20px_40px_-24px_rgba(11,29,38,0.5)] transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.03]" />
+      </div>
+      <div class="p-7">
+        <p class="text-[15px] text-[#5B6770]">Currently</p>
+        <p class="mt-1 text-[1.35rem] font-semibold leading-snug tracking-[-0.02em] text-[#0B1D26]">Web Developer and DevOps at Pak Imtehan</p>
+        <span class="arrow-link mt-4">See the project</span>
+      </div>
+    </a>
 
-    <!-- Subtitle / Bio Teaser -->
-    <p class="text-lg sm:text-xl text-slate-600 max-w-2xl font-normal leading-relaxed mb-10">
-      "Technical Roots, Creative Wings." Building resilient, high-speed digital architectures — from headless WooCommerce and custom Elementor engines to modern Astro platforms and AI algorithms.
-    </p>
-
-    <!-- Call to Actions -->
-    <div class="flex flex-wrap items-center justify-center gap-4 mb-16">
-      <a 
-        href="#featured" 
-        class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700 transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5"
-      >
-        <span>Explore Featured Projects</span>
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="7" y1="7" x2="17" y2="17"></line>
-          <polyline points="17 7 17 17 7 17"></polyline>
-        </svg>
-      </a>
-
-      <a 
-        href="#archive" 
-        class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-800 font-semibold text-sm border border-slate-200/90 hover:border-slate-300 hover:bg-slate-50 transition-all shadow-sm hover:-translate-y-0.5"
-      >
-        <span>View 30+ Client Works</span>
-        <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold">Live</span>
-      </a>
-
-      <a 
-        href="https://github.com/ehtishamnaveed" 
-        target="_blank" 
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-slate-100 text-slate-700 hover:text-slate-900 font-medium text-sm hover:bg-slate-200/80 transition-all"
-        title="GitHub Profile"
-      >
-        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
-        </svg>
-        <span>GitHub</span>
-      </a>
+    <div class="hero-card rounded-[28px] bg-white p-8 sm:p-9 lg:col-span-4">
+      <p class="text-[3.25rem] font-semibold leading-none tracking-[-0.04em] text-[#0B1D26]"><span class="count" data-to="25">25</span>+</p>
+      <p class="mt-3 text-[17px] text-[#5B6770]">Client websites shipped for businesses in the UK, UAE and Pakistan</p>
     </div>
-
-    <!-- Live Performance Metrics Bento Row -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-4xl text-left">
-      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
-        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
-          <span>30</span><span class="text-blue-600">+</span>
-        </div>
-        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
-          Client Deployments
-        </div>
-        <p class="text-[11px] text-slate-400 mt-1">UAE, UK, US & Pakistan</p>
-      </div>
-
-      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
-        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
-          <span>100</span><span class="text-emerald-500">%</span>
-        </div>
-        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
-          Client Satisfaction
-        </div>
-        <p class="text-[11px] text-slate-400 mt-1">Engineered to perfection</p>
-      </div>
-
-      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
-        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
-          <span>&lt;0.5</span><span class="text-indigo-600">s</span>
-        </div>
-        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
-          Avg First Paint
-        </div>
-        <p class="text-[11px] text-slate-400 mt-1">Optimal Core Web Vitals</p>
-      </div>
-
-      <div class="p-5 rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 shadow-soft hover:border-blue-300 transition-all">
-        <div class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-baseline gap-1">
-          <span>Full</span><span class="text-blue-600">Stack</span>
-        </div>
-        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
-          Architecture
-        </div>
-        <p class="text-[11px] text-slate-400 mt-1">WordPress, Node, Astro</p>
-      </div>
+    <div class="hero-card rounded-[28px] bg-white p-8 sm:p-9 lg:col-span-3">
+      <p class="text-[3.25rem] font-semibold leading-none tracking-[-0.04em] text-[#0B1D26]"><span class="count" data-to="4">4</span>+</p>
+      <p class="mt-3 text-[17px] text-[#5B6770]">Years building for the web</p>
+    </div>
+    <div class="hero-card rounded-[28px] bg-[#EAF1F6] p-8 sm:p-9 lg:col-span-5">
+      <p class="text-[15px] font-medium text-[#1F3E51]">What I use every day</p>
+      <div class="mt-5"><Logos logos={["wordpress","woocommerce","php","astro","python","claude"]} /></div>
     </div>
   </div>
 </section>

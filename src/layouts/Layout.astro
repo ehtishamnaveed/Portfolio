@@ -5,8 +5,8 @@ interface Props {
 }
 
 const {
-  title = "Muhammad Ehtisham — Software Engineer & WordPress Architect",
-  description = "Portfolio of Muhammad Ehtisham Naveed: Senior Software Engineer, Headless WordPress & WooCommerce Architect, and Creative Technologist."
+  title = "Muhammad Ehtisham | Web Developer and AI Automation Engineer",
+  description = "Portfolio of Muhammad Ehtisham Naveed: WordPress and WooCommerce websites, technical SEO and AI automation."
 } = Astro.props;
 
 import '../styles/global.css';
@@ -37,47 +37,7 @@ import '../styles/global.css';
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content="/assets/Portfolio-image1.1.png" />
   </head>
-  <body class="bg-white text-slate-700 min-h-screen selection:bg-blue-600 selection:text-white flex flex-col justify-between antialiased">
-    <!-- Subtle top ambient light glow -->
-    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-blue-50/60 via-indigo-50/20 to-transparent pointer-events-none -z-10 blur-3xl"></div>
-
+  <body class="bg-[var(--bg-main)] text-slate-700 antialiased selection:bg-[#1F3E51] selection:text-white">
     <slot />
-
-    <!-- Smooth Scrolling Engine with Lenis -->
-    <script>
-      import Lenis from 'lenis';
-
-      const lenis = new Lenis({
-        duration: 1.2,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        orientation: 'vertical',
-        gestureOrientation: 'vertical',
-        smoothWheel: true,
-        wheelMultiplier: 1,
-        touchMultiplier: 2,
-        infinite: false,
-      });
-
-      function raf(time: number) {
-        lenis.raf(time);
-        requestAnimationFrame(raf);
-      }
-
-      requestAnimationFrame(raf);
-
-      // Handle smooth scroll anchor clicks
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener('click', function (e) {
-          const href = (this as HTMLAnchorElement).getAttribute('href');
-          if (href && href.startsWith('#') && href.length > 1) {
-            const target = document.querySelector(href);
-            if (target) {
-              e.preventDefault();
-              lenis.scrollTo(target, { offset: -80 });
-            }
-          }
-        });
-      });
-    </script>
   </body>
 </html>

@@ -1,160 +1,31 @@
 ---
-// FeaturedProjects.astro - Marquee Selected Works
-const featured = [
-  {
-    id: "01",
-    title: "A & R MultiBiz",
-    badge: "Enterprise Holding Studio",
-    tagline: "High-Performance Product Studio & Interactive Enterprise Platform",
-    desc: "A category-defining enterprise portfolio engineered with Astro, custom interactive WebGL kinetic particle engines, Lenis smooth scrolling, and an award-caliber bento grid layout. Deployed on Cloudflare global edge.",
-    image: "/assets/portfolio_image_01.png",
-    stack: ["Astro", "WebGL / Canvas", "Tailwind CSS", "Lenis Scroll", "Cloudflare"],
-    liveUrl: "https://armultibiz.pages.dev",
-    liveLabel: "Live Platform ↗"
-  },
-  {
-    id: "02",
-    title: "FlapMind (AI Engine)",
-    badge: "Genetic Algorithm & Neural Network",
-    tagline: "Autonomous Machine Learning Desktop Game",
-    desc: "A Flappy Bird-inspired game with dual gameplay: user-controlled and autonomous AI mode. Implemented genetic algorithms to train neural networks that learn to navigate obstacles independently across evolutionary generations.",
-    image: "/assets/MainScreen.png",
-    stack: ["Python", "Pygame", "Neural Networks", "Genetic Algorithms", "AI"],
-    githubUrl: "https://github.com/ehtishamnaveed/FlapMind",
-    liveLabel: "GitHub Repo ↗"
-  },
-  {
-    id: "03",
-    title: "Headless WooCommerce SDK",
-    badge: "Developer API Library",
-    tagline: "Decoupled E-Commerce Infrastructure SDK",
-    desc: "A high-efficiency client library bridging decoupled frontends (React, Next.js, Astro) with WooCommerce REST endpoints, session-based cart synchronization, customer authentication, and secure checkout webhooks.",
-    image: "/assets/demo-screenshots.png",
-    stack: ["TypeScript", "Node.js", "REST APIs", "WooCommerce", "CoCart"],
-    githubUrl: "https://github.com/ehtishamnaveed/Headless-Api-SDK",
-    liveLabel: "GitHub SDK ↗"
-  },
-  {
-    id: "04",
-    title: "Pak Imtehan",
-    badge: "EdTech Exam Engine",
-    tagline: "National Civil Service Examination Platform",
-    desc: "Specialized assessment portal delivering rigorous civil service past papers, timed practice exams, algorithmic scoring, and high-signal syllabus breakdowns for competitive exams in Pakistan.",
-    image: "/assets/pakimtehan.webp",
-    stack: ["Astro", "Tailwind CSS", "Dynamic APIs", "Cloudflare", "Edge CDN"],
-    liveUrl: "https://pakimtehan.com",
-    liveLabel: "Live Platform ↗"
-  }
-];
+import SectionHeading from './SectionHeading.astro';
+import Logos from './Logos.astro';
+import { projects } from '../data/site';
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
-
-<section id="featured" class="py-28 bg-white relative">
-  <div class="max-w-6xl mx-auto px-6">
-    <!-- Section Heading -->
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-16">
-      <div>
-        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3">
-          Selected Works
-        </div>
-        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
-          Featured Engineering
-        </h2>
-        <p class="text-slate-600 text-base sm:text-lg mt-3 max-w-xl">
-          A curated selection of platforms, AI simulations, and open-source SDKs designed for real-world impact.
-        </p>
-      </div>
-
-      <a 
-        href="#archive" 
-        class="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:text-blue-700 group shrink-0"
-      >
-        <span>Explore all 30+ client projects</span>
-        <span class="group-hover:translate-x-1 transition-transform">→</span>
-      </a>
+<section id="work" class="work">
+  <div class="work-stage mx-auto flex max-w-[1200px] flex-col px-5 py-20 sm:px-8 md:h-[100dvh] md:pb-8 md:pt-24">
+    <div class="flex items-end justify-between gap-6">
+      <SectionHeading text="Selected work" />
+      <p class="hidden pb-4 text-[15px] tabular-nums text-[#5B6770] md:block"><span class="work-count">01</span> / {pad(projects.length)}</p>
     </div>
 
-    <!-- Projects Grid -->
-    <div class="space-y-16">
-      {featured.map((item, index) => {
-        const isReversed = index % 2 !== 0;
-        return (
-          <div class={`grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center p-6 sm:p-10 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:border-blue-200 transition-all duration-300 shadow-soft`}>
-            <!-- Image Mockup Column -->
-            <div class={`lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
-              <div class="group relative rounded-2xl overflow-hidden border border-slate-200/90 shadow-md bg-white aspect-[16/10] flex items-center justify-center p-2">
-                <img 
-                  src={item.image} 
-                  alt={item.title} 
-                  class="w-full h-full object-cover object-top rounded-xl group-hover:scale-[1.02] transition-transform duration-500" 
-                  loading="lazy"
-                />
-                <div class="absolute inset-0 bg-blue-900/0 group-hover:bg-blue-900/5 transition-colors pointer-events-none"></div>
-              </div>
-            </div>
-
-            <!-- Content Column -->
-            <div class={`lg:col-span-5 flex flex-col justify-between ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}>
-              <div>
-                <div class="flex items-center gap-3 mb-4">
-                  <span class="text-xs font-mono font-bold text-slate-400">
-                    {item.id}
-                  </span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-blue-100/70 text-blue-800 text-[11px] font-bold">
-                    {item.badge}
-                  </span>
-                </div>
-
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2">
-                  {item.title}
-                </h3>
-                <h4 class="text-sm font-semibold text-blue-600 mb-4">
-                  {item.tagline}
-                </h4>
-
-                <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
-                  {item.desc}
-                </p>
-
-                <!-- Tech Stack Tags -->
-                <div class="flex flex-wrap gap-2 mb-8">
-                  {item.stack.map((t) => (
-                    <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-slate-700 text-xs font-medium">
-                      {t}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <!-- Action Links -->
-              <div class="flex items-center gap-4">
-                {item.liveUrl && (
-                  <a 
-                    href={item.liveUrl} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-blue-600 text-white font-semibold text-xs hover:bg-blue-700 transition-colors shadow-sm"
-                  >
-                    <span>{item.liveLabel}</span>
-                  </a>
-                )}
-                {item.githubUrl && (
-                  <a 
-                    href={item.githubUrl} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-900 text-white font-semibold text-xs hover:bg-slate-800 transition-colors shadow-sm"
-                  >
-                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
-                    </svg>
-                    <span>View on GitHub</span>
-                  </a>
-                )}
-              </div>
-            </div>
+    <div class="slides relative mt-10 grid gap-6 md:mt-8 md:block md:flex-1">
+      {projects.map((p, i) => (
+        <article id={p.id} class={`slide grid overflow-hidden rounded-[28px] md:absolute md:inset-0 lg:grid-cols-12 ${i % 2 === 0 ? 'bg-[#EAF1F6]' : 'bg-white'}`}>
+          <div class="slide-copy flex flex-col justify-center p-9 sm:p-12 lg:col-span-5">
+            <p class="text-[15px] font-medium text-[#3B6F90]">{p.kind}</p>
+            <h3 class="mt-2 text-[2rem] font-semibold leading-[1.1] tracking-[-0.025em] text-[#0B1D26] sm:text-[2.5rem]">{p.title}</h3>
+            <p class="mt-4 max-w-[44ch] text-[17px] leading-relaxed text-[#5B6770]">{p.desc}</p>
+            <div class="mt-8"><Logos logos={p.logos} /></div>
+            {p.url && <a href={p.url} target="_blank" rel="noopener" class="arrow-link mt-8">{p.urlLabel}</a>}
           </div>
-        );
-      })}
+          <div class="slide-media relative min-h-[260px] lg:col-span-7">
+            <img src={p.image} alt={`${p.title} screenshot`} loading={i < 2 ? 'eager' : 'lazy'} class="slide-img absolute left-6 right-0 top-6 h-[calc(100%-1.5rem)] w-[calc(100%-1.5rem)] rounded-tl-[18px] object-cover object-left-top shadow-[0_30px_60px_-30px_rgba(11,29,38,0.55)] lg:left-0 lg:top-12 lg:h-[calc(100%-3rem)] lg:w-full" />
+          </div>
+        </article>
+      ))}
     </div>
   </div>
 </section>

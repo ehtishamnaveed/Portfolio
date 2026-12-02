@@ -2,26 +2,26 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
-import About from '../components/About.astro';
 import FeaturedProjects from '../components/FeaturedProjects.astro';
-import ProjectArchive from '../components/ProjectArchive.astro';
-import SkillsMatrix from '../components/SkillsMatrix.astro';
+import Services from '../components/Services.astro';
+import About from '../components/About.astro';
+import Experience from '../components/Experience.astro';
 import Contact from '../components/Contact.astro';
-import Footer from '../components/Footer.astro';
 ---
-
-<Layout 
-  title="Muhammad Ehtisham — Programmer at Heart. Architect by Craft."
-  description="Portfolio of Muhammad Ehtisham Naveed: Full-Stack Engineer, WordPress Architect, and Creative Technologist. Specializing in high-performance web systems and headless architectures."
+<Layout
+  title="Muhammad Ehtisham | Web Developer and AI Automation Engineer"
+  description="Muhammad Ehtisham builds WordPress and WooCommerce websites, runs technical SEO and builds AI automation for clients in the UK, UAE and Pakistan."
 >
   <Navbar />
   <main>
     <Hero />
-    <About />
     <FeaturedProjects />
-    <ProjectArchive />
-    <SkillsMatrix />
+    <About />
+    <Services />
+    <Experience />
     <Contact />
   </main>
-  <Footer />
 </Layout>
+<script>
+  import '../scripts/motion';
+</script>
