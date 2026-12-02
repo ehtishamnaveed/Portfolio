@@ -88,9 +88,11 @@ mm.add('(prefers-reduced-motion: no-preference)', () => {
   mm.add('(max-width: 767px)', () => {
     gsap.utils.toArray<HTMLElement>('.slide').forEach((sl) => {
       gsap.from(sl, { y: 40, autoAlpha: 0, duration: 1, ease, scrollTrigger: { trigger: sl, start: 'top 88%', once: true } });
-      // Same details as desktop: the screenshot settles in and the copy rises line by line.
-      gsap.from(sl.querySelector('.slide-img'), { scale: 1.06, xPercent: 8, duration: 1.2, ease, scrollTrigger: { trigger: sl, start: 'top 88%', once: true } });
-      gsap.from(sl.querySelector('.slide-copy')!.children, { y: 30, autoAlpha: 0, duration: 0.8, stagger: 0.08, ease, scrollTrigger: { trigger: sl, start: 'top 85%', once: true } });
+      // Scroll-linked: the screenshot drifts up and settles as the card moves through the viewport.
+      const img = sl.querySelector('.slide-img');
+      if (img) gsap.fromTo(img, { yPercent: 10, scale: 1.05 }, { yPercent: -4, scale: 1, ease: 'none', scrollTrigger: { trigger: sl, start: 'top bottom', end: 'bottom top', scrub: true } });
+      // The copy fills in line by line as you scroll into it.
+      gsap.fromTo(sl.querySelector('.slide-copy')!.children, { y: 30, autoAlpha: 0.15 }, { y: 0, autoAlpha: 1, stagger: 0.12, ease: 'none', scrollTrigger: { trigger: sl, start: 'top 80%', end: 'top 35%', scrub: true } });
     });
   });
 
